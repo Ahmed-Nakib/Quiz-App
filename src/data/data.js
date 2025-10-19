@@ -6,7 +6,7 @@ export const data = [
     option2: "Printer",
     option3: "Speaker",
     option4: "Scanner",
-    correctAnswer: "1",
+    correctAnswer: 1,
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ export const data = [
     option2: "Google Chrome",
     option3: "Adobe Photoshop",
     option4: "Windows Media Player",
-    correctAnswer: "2",
+    correctAnswer: 2,
   },
   {
     id: 3,
@@ -24,7 +24,7 @@ export const data = [
     option2: "Computer Power Utility",
     option3: "Control Processing User",
     option4: "Central Performance Unit",
-    correctAnswer: "1",
+    correctAnswer: 1,
   },
   {
     id: 4,
@@ -33,7 +33,7 @@ export const data = [
     option2: "F2",
     option3: "F5",
     option4: "F12",
-    correctAnswer: "3",
+    correctAnswer: 3,
   },
   {
     id: 5,
@@ -42,6 +42,6 @@ export const data = [
     option2: "CSS",
     option3: "Python",
     option4: "C++",
-    correctAnswer: "2",
+    correctAnswer: 2,
   },
 ];
